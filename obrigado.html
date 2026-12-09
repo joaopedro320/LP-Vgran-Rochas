@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ================================================================
+     [QH4 SLOT 1] GOOGLE TAG MANAGER (HEAD)
+     O que colar: o snippet <script> do GTM, o mais alto possível no <head>.
+     Exemplo:
+     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+     })(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+     ================================================================ -->
+
+<!-- ================================================================
+     [QH4 SLOT 2] VERIFICAÇÕES DE DOMÍNIO
+     O que colar: metas de verificação (Meta Business, Google Search Console etc.).
+     Exemplo:
+     <meta name="facebook-domain-verification" content="XXXXXXXX">
+     <meta name="google-site-verification" content="XXXXXXXX">
+     ================================================================ -->
+
+<!-- ================================================================
+     [QH4 SLOT 3] META PIXEL DIRETO (SÓ SE NÃO FOR USAR VIA GTM)
+     O que colar: o código base do Pixel. Se o Pixel estiver no GTM, deixe vazio.
+     Exemplo:
+     <script>!function(f,b,e,v,n,t,s){...}(window,document,'script',
+     'https://connect.facebook.net/en_US/fbevents.js');
+     fbq('init','PIXEL_ID');fbq('track','PageView');</script>
+     ================================================================ -->
+
+<!-- ================================================================
+     [QH4 SLOT 4] GTAG GOOGLE ADS / GA4 DIRETO (SÓ SE NÃO FOR USAR VIA GTM)
+     Exemplo:
+     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXX"></script>
+     <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+     gtag('js',new Date());gtag('config','AW-XXXXXXXXX');</script>
+     ================================================================ -->
+
+<title>Recebemos seu contato | VGran Rochas e Superfícies</title>
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#333238">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+.simples{min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;padding:3rem 1.5rem;position:relative;overflow:hidden;background:var(--grafite);color:#fff}
+.simples__fundo{position:absolute;inset:0}.simples__fundo img{width:100%;height:100%;object-fit:cover;opacity:.22}
+.simples__box{position:relative;max-width:560px}
+.simples__box img.logo{width:190px;margin:0 auto 2.6rem}
+.simples h1{color:#fff;font-weight:300;font-size:clamp(2.2rem,5vw,3.4rem)}
+.simples p{color:rgba(255,255,255,.8);margin:0 auto 2rem}
+.losango{width:14px;height:14px;background:var(--ouro);transform:rotate(45deg);margin:0 auto 1.6rem}
+.barra{height:2px;background:rgba(255,255,255,.18);max-width:260px;margin:0 auto 2rem;overflow:hidden}.barra i{display:block;height:100%;background:var(--ouro-claro);transform-origin:left;animation:enche 4s linear forwards;transform:scaleX(0)}
+</style>
+
+<!-- ================================================================
+     [QH4 SLOT 8] CONVERSÃO DA PÁGINA DE OBRIGADO
+     O evento "thank_you_view" já vai para o dataLayer automaticamente.
+     Se usar tags diretas (sem GTM), cole aqui o evento de conversão.
+     Exemplo Google Ads: <script>gtag('event','conversion',{'send_to':'AW-XXXXXXXXX/XXXXXXXX'});</script>
+     Exemplo Meta Pixel: <script>fbq('track','Lead');</script>
+     ================================================================ -->
+</head>
+<body>
+
+<!-- ================================================================
+     [QH4 SLOT 5] GOOGLE TAG MANAGER (NOSCRIPT) - logo após abrir o <body>
+     Exemplo:
+     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+     ================================================================ -->
+<main class="simples">
+  <picture class="simples__fundo" aria-hidden="true"><source srcset="/assets/img/hero-3.webp" type="image/webp"><img src="/assets/img/hero-3.jpg" alt="" width="1920" height="1080"></picture>
+  <div class="simples__box">
+    <img class="logo" src="/assets/img/logo-vgran-claro.png" alt="VGran Rochas e Superfícies" width="640" height="157">
+    <div class="losango" aria-hidden="true"></div>
+    <h1>Recebemos seu contato</h1>
+    <p>Em instantes você vai para o WhatsApp da VGran para continuar a conversa com um consultor.</p>
+    <div class="barra" aria-hidden="true"><i></i></div>
+    <a href="#" id="ir-wa" class="btn btn--ouro">Abrir o WhatsApp agora</a>
+  </div>
+</main>
+<script src="/assets/js/tracking.js"></script>
+<script>
+(function(){
+  var C=window.QH4_CONFIG, link=window.qh4WaLink(C.mensagemPosForm);
+  var a=document.getElementById('ir-wa'); a.href=link;
+  a.addEventListener('click',function(){window.qh4Track(C.conversoes.whatsapp,{wa_local:'obrigado'});});
+  window.qh4Track(C.conversoes.obrigado,{});
+  setTimeout(function(){window.location.href=link;},4000);
+})();
+</script>
+
+<!-- Funil do LIA & IVO (QH4) -->
+<script src="https://app-validacao-lp-sapp-validacao-lp.vercel.app/api/t" data-lp="lp-vgran-marmoraria" defer></script>
+
+<!-- ================================================================
+     [QH4 SLOT 6] SCRIPTS DE TERCEIROS (antes do </body>)
+     O que colar: chat, heatmap (Clarity/Hotjar) e outros scripts.
+     Exemplo:
+     <script>(function(c,l,a,r,i,t,y){...})(window,document,"clarity","script","XXXXXXX");</script>
+     ================================================================ -->
+</body>
+</html>
