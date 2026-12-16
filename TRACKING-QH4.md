@@ -5,11 +5,11 @@ Os mesmos slots estão nas três páginas (index, obrigado e 404), em blocos de 
 
 | Slot | Onde | O que colar | Páginas |
 |---|---|---|---|
-| 1 | Topo do `<head>` | GTM (script) | todas |
+| 1 | Topo do `<head>` | GTM (script) — **instalado: GTM-W5JQ4T3V** | todas |
 | 2 | `<head>` | Verificações de domínio (Meta, Search Console) | todas |
 | 3 | `<head>` | Meta Pixel direto, **só se não usar GTM** | todas |
 | 4 | `<head>` | gtag do Google Ads / GA4 direto, **só se não usar GTM** | todas |
-| 5 | Logo após `<body>` | GTM noscript | todas |
+| 5 | Logo após `<body>` | GTM noscript — **instalado: GTM-W5JQ4T3V** | todas |
 | 6 | Antes de `</body>` | Clarity, Hotjar, chat e outros | todas |
 | 7 | `assets/js/tracking.js` | WhatsApp, webhook do Apps Script, rótulos de conversão | config única |
 | 8 | `<head>` da obrigado.html | Evento de conversão direto (Ads/Pixel), se não usar GTM | obrigado |
